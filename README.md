@@ -30,3 +30,7 @@ Run `uv run --frozen python -m unittest -v`. The [tests](test_policy.py) count H
 The server audit records authentication failures and tool decisions using fixed labels. It omits credentials, request IDs, arguments and unrecognized tool names. It does not cover every rejected HTTP request or control third-party debug logging.
 
 This example assumes one event loop and a trusted host. Code with the raw credential can bypass the client gateway. The server still enforces project access. The example omits Grimoire’s owner checks, OAuth flows, durable transactions, rate limiting and real records. It is not a deployable network proxy.
+
+## License
+
+MIT ([`LICENSE`](LICENSE)).
